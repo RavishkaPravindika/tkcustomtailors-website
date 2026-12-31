@@ -40,7 +40,8 @@ export default function StaffPage() {
             />
           </AnimatedSection>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+          {/* Row 1: CEO & Manager */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 max-w-3xl mx-auto">
             {[
               {
                 id: "ceo",
@@ -49,14 +50,6 @@ export default function StaffPage() {
                 experience: "00+ Years",
                 description: "A short description about the CEO goes here. Their legacy, vision, and contribution to the craft.",
                 image: "/Staff/CEO.PNG",
-              },
-              {
-                id: "dba",
-                name: "Sadew Yoshitha",
-                role: "Data & Business Analytics Associate",
-                experience: "00+ Years",
-                description: "A short description about the CEO goes here. Their leadership style, passion, and goals for the future.",
-                image: "/Staff/DBA.PNG",
               },
               {
                 id: "manager",
@@ -76,7 +69,7 @@ export default function StaffPage() {
                       alt={leader.name}
                       fill
                       className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
-                      sizes="(max-width: 768px) 100vw, 33vw"
+                      sizes="(max-width: 768px) 100vw, 50vw"
                       unoptimized
                     />
                     {/* Role badge */}
@@ -113,6 +106,40 @@ export default function StaffPage() {
               </AnimatedSection>
             ))}
           </div>
+
+          {/* Row 2: Data & Business Analytics Associate (Half-height card) */}
+          <div className="mt-8 max-w-3xl mx-auto flex justify-center">
+            <AnimatedSection delay={0.24} className="w-full md:w-[calc(50%-1rem)]">
+              <div className="card group overflow-hidden flex flex-col">
+                {/* Half-height portrait image */}
+                <div className="relative w-full aspect-[3/2] overflow-hidden">
+                  <Image
+                    src="/Staff/DBA.PNG"
+                    alt="Sadew Yoshitha"
+                    fill
+                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                    sizes="(max-width: 768px) 100vw, 384px"
+                    unoptimized
+                  />
+                  {/* Role badge */}
+                  <div
+                    className="absolute top-4 left-4 max-w-[calc(100%-2rem)] px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase"
+                    style={{ backgroundColor: "var(--foreground)", color: "var(--background)" }}
+                  >
+                    Data & Business Analytics Associate
+                  </div>
+                </div>
+
+                {/* Info */}
+                <div className="p-5 flex flex-col">
+                  <h3 className="font-serif text-xl font-bold text-[var(--foreground)] mb-0">
+                    Sadew Yoshitha
+                  </h3>
+                  <div className="elegant-divider mb-2" />
+                </div>
+              </div>
+            </AnimatedSection>
+          </div>
         </div>
       </section>
 
@@ -148,7 +175,7 @@ export default function StaffPage() {
                   {/* Info */}
                   <div className="p-6 flex flex-col flex-1">
                     {/* Experience badge */}
-                    <div className="flex justify-center mb-4">
+                    {/* <div className="flex justify-center mb-4">
                       <span
                         className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full"
                         style={{ backgroundColor: "var(--muted-bg)", color: "var(--foreground)" }}
@@ -156,12 +183,12 @@ export default function StaffPage() {
                         <span className="w-1.5 h-1.5 rounded-full bg-[var(--foreground)] inline-block" />
                         {member.yearsOfExperience} Years Experience
                       </span>
-                    </div>
+                    </div> */}
 
-                    <div className="flex flex-col justify-start min-h-[120px]">
+                    <div className="flex flex-col justify-start min-h-[60px]">
                       <h3 className="font-serif text-xl font-bold text-[var(--foreground)] mb-1">{member.name}</h3>
-                      <p className="text-sm font-semibold text-[var(--muted)] mb-1">{member.position}</p>
-                      <p className="text-xs text-[var(--muted)] italic mb-4">{member.specialization}</p>
+                      {/* <p className="text-sm font-semibold text-[var(--muted)] mb-1">{member.position}</p> */}
+                      {/* <p className="text-xs text-[var(--muted)] italic mb-4">{member.specialization}</p> */}
                     </div>
 
                     <div className="elegant-divider mb-4" style={{ margin: "0 auto 1rem" }} />
