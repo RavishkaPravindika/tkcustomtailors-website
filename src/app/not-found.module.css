@@ -1,0 +1,237 @@
+.wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  font-family: var(--font-inter), "Inter", system-ui, sans-serif;
+  background: #111111;
+  color: #ffffff;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.wrapper ::selection {
+  background: #ffffff;
+  color: #111111;
+}
+
+/* Background: Horizontal Two-Color Stripes (matching logo theme) */
+.bgPattern {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background: repeating-linear-gradient(
+    180deg,
+    #1c1c1c 0px,
+    #1c1c1c 12px,
+    #111111 12px,
+    #111111 24px
+  );
+}
+
+/* Vignette overlay for depth and elegance */
+.bgPattern::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(17, 17, 17, 0.3) 0%,
+    rgba(11, 11, 11, 0.85) 100%
+  );
+  pointer-events: none;
+}
+
+/* Main container */
+.container {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+}
+
+/* Logo */
+.logoWrapper {
+  margin-bottom: 1rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.logoCircle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: repeating-linear-gradient(
+    180deg,
+    #333333 0px,
+    #333333 5px,
+    #000000 5px,
+    #000000 10px
+  );
+  border: 2px solid #444444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  position: relative;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5), 0 0 60px rgba(0, 0, 0, 0.3);
+}
+
+.logoText {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+.brandName {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+/* Scissors divider */
+.scissorsDivider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0.75rem 0 1.5rem;
+  animation: fadeIn 0.8s ease-out 0.2s both;
+}
+
+.dividerLine {
+  width: 36px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.scissorsIcon {
+  color: rgba(255, 255, 255, 0.3);
+  width: 14px;
+  height: 14px;
+}
+
+/* 404 Text & Headings */
+.errorCode {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+  color: #6b7280;
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+.heading {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+
+.headingItalic {
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.subheading {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  color: #9ca3af;
+  max-width: 480px;
+  margin: 0.5rem auto 2rem;
+  line-height: 1.5;
+  font-weight: 300;
+  animation: fadeInUp 0.8s ease-out 0.5s both;
+}
+
+/* Buttons & Links */
+.btnHome {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #ffffff;
+  color: #111111;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 100px;
+  transition: all 0.3s ease;
+  animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+
+.btnHome:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.15);
+  background: #e5e5e5;
+}
+
+.btnHome svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Footer */
+.footerText {
+  position: absolute;
+  bottom: 2rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+  letter-spacing: 0.05em;
+  animation: fadeIn 0.8s ease-out 0.9s both;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-height: 500px) {
+  .footerText {
+    position: relative;
+    margin-top: 2rem;
+    bottom: 0;
+  }
+}
