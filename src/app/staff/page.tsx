@@ -53,7 +53,7 @@ export default function StaffPage() {
               },
               {
                 id: "manager",
-                name: "Manager Name",
+                name: "Dhananjaya Srimal",
                 role: "Manager",
                 experience: "00+ Years",
                 description: "A short description about the manager goes here. Their expertise and day-to-day role in the business.",

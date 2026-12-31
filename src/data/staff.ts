@@ -4,7 +4,7 @@ import { StaffMember } from "@/types";
 export const staffMembers: StaffMember[] = [
   {
     id: "1",
-    name: "Mr. Keerthi Wijithasiri",
+    name: "Mr. Thilak Wijithasiri",
     position: "Master Tailor & Founder",
     yearsOfExperience: 35,
     specialization: "Bespoke Suits & Wedding Wear",
@@ -32,11 +32,11 @@ export const staffMembers: StaffMember[] = [
   },
   {
     id: "4",
-    name: "Mr. T. K. Karunasena",
+    name: "Mr. Dayaratne",
     position: "Alteration Expert",
     yearsOfExperience: 8,
     specialization: "Alterations & Fabric Repairs",
     bio: "Suresh possesses an extraordinary ability to transform ill-fitting garments into perfectly tailored pieces. His expertise in alterations and repair work makes him an invaluable part of our team.",
-    image: "/Staff/Member1.jpg",
+    image: "/Staff/Dayaratne.jpg",
   },
 ];
