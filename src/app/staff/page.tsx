@@ -40,8 +40,8 @@ export default function StaffPage() {
             />
           </AnimatedSection>
 
-          {/* Row 1: CEO & Manager */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16 max-w-3xl mx-auto">
+          {/* Row 1: CEO, Manager & Director */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
             {[
               {
                 id: "ceo",
@@ -59,6 +59,14 @@ export default function StaffPage() {
                 description: "A short description about the manager goes here. Their expertise and day-to-day role in the business.",
                 image: "/Staff/Manager.jpg",
               },
+              {
+                id: "director",
+                name: "Ms. Minushi Silva",
+                role: "Director",
+                experience: "00+ Years",
+                description: "A short description about the director goes here. Their vision, leadership, and contribution to the company.",
+                image: "/Staff/Director.jpeg",
+              },
             ].map((leader, index) => (
               <AnimatedSection key={leader.id} delay={index * 0.12}>
                 <div className="card group overflow-hidden flex flex-col h-full">
@@ -69,7 +77,7 @@ export default function StaffPage() {
                       alt={leader.name}
                       fill
                       className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
-                      sizes="(max-width: 768px) 100vw, 50vw"
+                      sizes="(max-width: 768px) 100vw, 33vw"
                       unoptimized
                     />
                     {/* Role badge */}
@@ -107,38 +115,57 @@ export default function StaffPage() {
             ))}
           </div>
 
-          {/* Row 2: Data & Business Analytics Associate (Half-height card) */}
-          <div className="mt-8 max-w-3xl mx-auto flex justify-center">
-            <AnimatedSection delay={0.24} className="w-full md:w-[calc(50%-1rem)]">
-              <div className="card group overflow-hidden flex flex-col">
-                {/* Half-height portrait image */}
-                <div className="relative w-full aspect-[3/2] overflow-hidden">
-                  <Image
-                    src="/Staff/DBA.png"
-                    alt="Sadew Yoshitha"
-                    fill
-                    className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
-                    sizes="(max-width: 768px) 100vw, 384px"
-                    unoptimized
-                  />
-                  {/* Role badge */}
-                  <div
-                    className="absolute top-4 left-4 max-w-[calc(100%-2rem)] px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase"
-                    style={{ backgroundColor: "var(--foreground)", color: "var(--background)" }}
-                  >
-                    Data & Business Analytics Associate
+          {/* Row 2: Associates (Half-height cards) */}
+          <div className="mt-8 flex flex-col md:flex-row justify-center gap-8">
+            {[
+              {
+                id: "dba",
+                name: "Mr. Sadew Yoshitha",
+                role: "Data & Business Analytics Associate",
+                image: "/Staff/DBA.png",
+              },
+              {
+                id: "bdm",
+                name: "Mr. Oshada Anuhas",
+                role: "Brand & Digital Marketing Associate",
+                image: "/Staff/BDM.jpeg",
+              },
+            ].map((associate, index) => (
+              <AnimatedSection
+                key={associate.id}
+                delay={0.36 + index * 0.12}
+                className="w-full md:w-[calc((100%-4rem)/3)]"
+              >
+                <div className="card group overflow-hidden flex flex-col h-full">
+                  {/* Half-height portrait image */}
+                  <div className="relative w-full aspect-[3/2] overflow-hidden">
+                    <Image
+                      src={associate.image}
+                      alt={associate.name}
+                      fill
+                      className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                      sizes="(max-width: 768px) 100vw, 384px"
+                      unoptimized
+                    />
+                    {/* Role badge */}
+                    <div
+                      className="absolute top-4 left-4 max-w-[calc(100%-2rem)] px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase"
+                      style={{ backgroundColor: "var(--foreground)", color: "var(--background)" }}
+                    >
+                      {associate.role}
+                    </div>
+                  </div>
+
+                  {/* Info */}
+                  <div className="p-5 flex flex-col flex-1">
+                    <h3 className="font-serif text-xl font-bold text-[var(--foreground)] mb-0">
+                      {associate.name}
+                    </h3>
+                    <div className="elegant-divider mb-2" />
                   </div>
                 </div>
-
-                {/* Info */}
-                <div className="p-5 flex flex-col">
-                  <h3 className="font-serif text-xl font-bold text-[var(--foreground)] mb-0">
-                    Mr. Sadew Yoshitha
-                  </h3>
-                  <div className="elegant-divider mb-2" />
-                </div>
-              </div>
-            </AnimatedSection>
+              </AnimatedSection>
+            ))}
           </div>
         </div>
       </section>

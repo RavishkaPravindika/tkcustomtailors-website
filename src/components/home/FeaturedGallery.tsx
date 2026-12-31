@@ -25,7 +25,7 @@ const featuredImages = [
   },
   {
     // src: "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600&q=80",
-    src:"/owner1.jpeg",
+    src:"/Workshop/Workshop1.jpg",
     alt: "Professional attire",
     category: "Workshop",
     span: "row-span-2",
