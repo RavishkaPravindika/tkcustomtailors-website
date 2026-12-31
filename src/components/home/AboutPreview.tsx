@@ -14,7 +14,7 @@ export default function AboutPreview() {
               <div className="relative w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-elegant">
                 <Image
                   // src="/owner1.jpeg"
-                  src="/Staff/CEO.PNG"
+                  src="/Staff/CEO.png"
                   alt="Master tailor at work"
                   fill
                   className="object-cover hover:scale-105 transition-transform duration-700"

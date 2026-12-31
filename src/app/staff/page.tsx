@@ -45,15 +45,15 @@ export default function StaffPage() {
             {[
               {
                 id: "ceo",
-                name: "Dumindu Shemal",
+                name: "Mr. Dumindu Shemal",
                 role: "Chief Executive Officer",
                 experience: "00+ Years",
                 description: "A short description about the CEO goes here. Their legacy, vision, and contribution to the craft.",
-                image: "/Staff/CEO.PNG",
+                image: "/Staff/CEO.png",
               },
               {
                 id: "manager",
-                name: "Dhananjaya Srimal",
+                name: "Mr. Dananjaya Srimal",
                 role: "Manager",
                 experience: "00+ Years",
                 description: "A short description about the manager goes here. Their expertise and day-to-day role in the business.",
@@ -114,7 +114,7 @@ export default function StaffPage() {
                 {/* Half-height portrait image */}
                 <div className="relative w-full aspect-[3/2] overflow-hidden">
                   <Image
-                    src="/Staff/DBA.PNG"
+                    src="/Staff/DBA.png"
                     alt="Sadew Yoshitha"
                     fill
                     className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
@@ -133,7 +133,7 @@ export default function StaffPage() {
                 {/* Info */}
                 <div className="p-5 flex flex-col">
                   <h3 className="font-serif text-xl font-bold text-[var(--foreground)] mb-0">
-                    Sadew Yoshitha
+                    Mr. Sadew Yoshitha
                   </h3>
                   <div className="elegant-divider mb-2" />
                 </div>
